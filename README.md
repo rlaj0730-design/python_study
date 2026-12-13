@@ -1,15 +1,18 @@
-# Python · 데이터 분석과 머신러닝 실습
+# Python · 데이터 분석과 머신러닝
 
-Python 문법에서 시작해 데이터 정리·시각화·수집을 거쳐 분류와 회귀 모델을 실습한 기록입니다.
+Python 문법부터 데이터 수집과 모델 비교까지 이어지는 수업 기록입니다. 노트북에는 실행 당시의 표와 그래프가 남아 있습니다.
 
-| 순서 | 실습 주제 |
+## 대표 실습
+
+| 노트북 | 확인할 결과 |
 | --- | --- |
-| Python 기초 | 변수, 조건문, 반복문, 자료구조, 함수 |
-| 데이터 처리 | NumPy, pandas, Matplotlib |
-| 웹과 데이터 수집 | Flask, requests, Selenium |
-| 머신러닝 | KNN, 의사결정나무, 선형 회귀, 손글씨 분류 |
+| [손글씨 숫자 분류](jupyter_notebook/05.machine%20learning/ex05_%EC%86%90%EA%B8%80%EC%94%A8%20%EB%8D%B0%EC%9D%B4%ED%84%B0%20%ED%99%9C%EC%9A%A9%20%EC%84%A0%ED%98%95%20%EB%B6%84%EB%A5%98%20%EC%8B%A4%EC%8A%B5.ipynb) | 같은 테스트 데이터에서 KNN은 96.45%, 결정 트리는 85.52%를 맞혔습니다. 결정 트리의 훈련 정확도는 100%여서 훈련·테스트 결과의 차이가 뚜렷합니다. |
+| [결정 트리와 클래스 불균형](jupyter_notebook/05.machine%20learning/ex02_%EB%87%8C%EC%A1%B8%EC%A4%91%EB%B6%84%EB%A5%98%28decisiontree%29.ipynb) | 범주형 변수를 원핫 인코딩하고 트리의 깊이를 바꿔 봤습니다. 음성 4,700건에 양성 209건이라 정확도가 높아도 양성을 얼마나 찾았는지는 별도로 봐야 합니다. |
+| [주택 가격 회귀](jupyter_notebook/05.machine%20learning/ex04_%20%EB%B3%B4%EC%8A%A4%ED%84%B4%20%EC%A3%BC%ED%83%9D%20%EB%8D%B0%EC%9D%B4%ED%84%B0%20%ED%99%9C%EC%9A%A9%20%EC%84%A0%ED%98%95%ED%9A%8C%EA%B7%80.ipynb) | 선형 회귀의 테스트 RMSE는 5.21이었습니다. 특성을 확장한 뒤에는 선형 회귀·Lasso·Ridge의 테스트 R²를 비교했습니다. |
 
-[실습 노트북 목록](jupyter_notebook)에서 단계별 파일을 볼 수 있습니다. 각 노트북은 사용한 라이브러리와 데이터가 있는 환경에서 위쪽 셀부터 순서대로 실행합니다. 외부 사이트를 대상으로 한 크롤링 예제는 당시 사이트 구조에 맞춰 작성했습니다.
+## 수업 순서
+
+[01 Python 기초](jupyter_notebook/01.python/) → [02 NumPy·pandas·Matplotlib](jupyter_notebook/02.python%20library/) → [03 Flask](jupyter_notebook/03.flask/) → [04 크롤링](jupyter_notebook/04.crawling/) → [05 머신러닝](jupyter_notebook/05.machine%20learning/)
 
 <details>
 <summary>기존 수업 학습 일지 전체 보기</summary>
